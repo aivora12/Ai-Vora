@@ -26,7 +26,7 @@ app.post("/ask", async (req, res) => {
       return res.json({ answer: "Hello 👋 I am EduChat-AI. How can I help you?" });
 
     if (/what is your name/i.test(question))
-      return res.json({ answer: "My name is EduChat-AI 🤖" });
+      return res.json({ answer: "My name is EduChat-AI " });
 
     // Add user message to memory
     conversations[userId].push({ role: "user", content: question });
